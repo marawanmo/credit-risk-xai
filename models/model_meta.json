@@ -1,0 +1,40 @@
+{
+  "model": "RandomForest",
+  "threshold": 0.25,
+  "baseline": "LogisticRegression",
+  "baseline_threshold": 0.35,
+  "params": {
+    "clf__max_depth": 10,
+    "clf__min_samples_leaf": 3,
+    "clf__n_estimators": 400
+  },
+  "seed": 42,
+  "cost_fn": 5,
+  "cost_fp": 1,
+  "version": "v1.0",
+  "frozen_at": "2026-12-20T22:11:55.609404",
+  "num_cols": [
+    "duration_months",
+    "credit_amount",
+    "installment_rate",
+    "residence_since",
+    "age",
+    "existing_credits",
+    "num_dependents"
+  ],
+  "cat_cols": [
+    "checking_status",
+    "credit_history",
+    "purpose",
+    "savings",
+    "employment_since",
+    "personal_status_sex",
+    "other_debtors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ]
+}
